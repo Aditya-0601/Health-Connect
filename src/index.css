@@ -1,0 +1,116 @@
+/* ============================================================
+   🌎 GLOBAL THEME — HEALTH CONNECT
+   Polished base styling for Tailwind-based UI
+============================================================ */
+
+body {
+  font-family: "Inter", system-ui, Arial, sans-serif;
+  background: #f8fafc;
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+* {
+  transition: all 0.15s ease;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 20px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Root Wrapper */
+#root {
+  padding: 1.5rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Cards / containers */
+.bg-white,
+.card {
+  border-radius: 8px;
+  background: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bg-white:hover,
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+button:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  outline: none;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.25);
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 700 !important;
+  letter-spacing: -0.3px;
+}
+
+/* Notification dropdown */
+.dropdown-panel {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+}
+
+/* Utility */
+.text-center {
+  text-align: center;
+}
+
+.centered-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  #root {
+    padding: 0.75rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+  }
+}
